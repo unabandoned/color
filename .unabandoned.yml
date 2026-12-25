@@ -6,6 +6,14 @@ upstream:
   repo: Qix-/color
   reason: "no npm release since 5.0.3 in November 2025; fixes merged since then are unreleased"
 
+  # Upstream commits looked at, so the drift report stops re-reporting them and
+  # a genuinely new commit stands out.
+  reviewed:
+    - sha: ad08820e
+      decision: ported
+      note: >-
+        corrects the HSL results shown in the README
+
 summary: >-
   Immutable color conversion and manipulation, with support for CSS color
   strings.
