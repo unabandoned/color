@@ -93,7 +93,7 @@ const color = Color.apple([65535, 65535, 65535])                // { model: 'app
 
 Set the values for individual channels with `alpha`, `red`, `green`, `blue`, `hue`, `saturationl` (hsl), `saturationv` (hsv), `lightness`, `whiteness`, `blackness`, `cyan`, `magenta`, `yellow`, `black`
 
-String constructors are handled by [color-string](https://www.npmjs.com/package/color-string)
+String constructors are handled by [@unabandoned/color-string](https://www.npmjs.com/package/@unabandoned/color-string)
 
 ### Getters
 ```js

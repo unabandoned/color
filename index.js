@@ -1,5 +1,5 @@
-import colorString from 'color-string';
-import convert from 'color-convert';
+import colorString from '@unabandoned/color-string';
+import convert from '@unabandoned/color-convert';
 
 const skippedModels = new Set([
 	// To be honest, I don't really feel like keyword belongs in color convert, but eh.
