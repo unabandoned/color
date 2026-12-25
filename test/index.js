@@ -1,6 +1,5 @@
-/* eslint-env node, mocha */
-
 import assert from 'node:assert';
+import {it} from 'node:test';
 import Color from '../index.js';
 
 const {deepEqual} = assert;

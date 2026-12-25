@@ -1,0 +1,28 @@
+schema: 1
+
+package: "@unabandoned/color"
+
+upstream:
+  repo: Qix-/color
+  reason: "no npm release since 5.0.3 in November 2025; fixes merged since then are unreleased"
+
+summary: >-
+  Immutable color conversion and manipulation, with support for CSS color
+  strings.
+
+why-forked: >-
+  @unabandoned/bootstrap-colorpicker bundles it into the script it ships, and
+  upstream had gone more than a year without a release while carrying runtime
+  dependencies of its own. The upstream repository still receives commits, so
+  if it resumes releasing, moving back is an option. The fork ships the two
+  fixes merged upstream after 5.0.3 and replaces xo, tsd and mocha with
+  node:test and a TypeScript check.
+
+used-by:
+  - consumer: "@unabandoned/bootstrap-colorpicker"
+    purpose: >-
+      bundled into dist/js, where it parses and converts the picked color
+
+status: active
+
+tags: [color, css, conversion]

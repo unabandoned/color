@@ -1,4 +1,6 @@
-# color
+# @unabandoned/color
+
+A maintained fork of [color](https://github.com/Qix-/color).
 
 > JavaScript library for immutable color conversion and manipulation with support for CSS color strings.
 
@@ -13,12 +15,12 @@ console.log(color.ansi256().object());  // { ansi256: 183, alpha: 0.5 }
 
 ## Install
 ```shell
-npm install color
+npm install @unabandoned/color
 ```
 
 ## Usage
 ```js
-import Color from 'color';
+import Color from '@unabandoned/color';
 ```
 
 ### Constructors
