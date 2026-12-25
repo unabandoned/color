@@ -1,4 +1,4 @@
-import type convert from 'color-convert';
+import type convert from '@unabandoned/color-convert';
 
 export type ColorLike = ColorInstance | string | ArrayLike<number> | number | Record<string, any>;
 export type ColorJson = {model: string; color: number[]; valpha: number};
