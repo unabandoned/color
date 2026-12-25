@@ -27,8 +27,8 @@ import Color from '@unabandoned/color';
 ```js
 // string constructor
 const color = Color('rgb(255, 255, 255)')                       // { model: 'rgb', color: [ 255, 255, 255 ], valpha: 1 }
-const color = Color('hsl(194, 53%, 79%)')                       // { model: 'hsl', color: [ 195, 53, 79 ], valpha: 1 }
-const color = Color('hsl(194, 53%, 79%, 0.5)')                  // { model: 'hsl', color: [ 195, 53, 79 ], valpha: 0.5 }
+const color = Color('hsl(194, 53%, 79%)')                       // { model: 'hsl', color: [ 194, 53, 79 ], valpha: 1 }
+const color = Color('hsl(194, 53%, 79%, 0.5)')                  // { model: 'hsl', color: [ 194, 53, 79 ], valpha: 0.5 }
 const color = Color('#FF0000')                                  // { model: 'rgb', color: [ 255, 0, 0 ], valpha: 1 }
 const color = Color('#FF000033')                                // { model: 'rgb', color: [ 255, 0, 0 ], valpha: 0.2 }
 const color = Color('lightblue')                                // { model: 'rgb', color: [ 173, 216, 230 ], valpha: 1 }
@@ -44,9 +44,9 @@ const color = Color.rgb([255, 255, 255])                        // { model: 'rgb
 const color = Color.rgb([0xFF, 0x00, 0x00, 0.5])                // { model: 'rgb', color: [ 255, 0, 0 ], valpha: 0.5 }
 
 // hsl
-const color = Color({h: 194, s: 53, l: 79})                     // { model: 'hsl', color: [ 195, 53, 79 ], valpha: 1 }
-const color = Color({h: 194, s: 53, l: 79, alpha: 0.5})         // { model: 'hsl', color: [ 195, 53, 79 ], valpha: 0.5 }
-const color = Color.hsl(194, 53, 79)                            // { model: 'hsl', color: [ 195, 53, 79 ], valpha: 1 }
+const color = Color({h: 194, s: 53, l: 79})                     // { model: 'hsl', color: [ 194, 53, 79 ], valpha: 1 }
+const color = Color({h: 194, s: 53, l: 79, alpha: 0.5})         // { model: 'hsl', color: [ 194, 53, 79 ], valpha: 0.5 }
+const color = Color.hsl(194, 53, 79)                            // { model: 'hsl', color: [ 194, 53, 79 ], valpha: 1 }
 
 // hsv
 const color = Color({h: 195, s: 25, v: 99})                     // { model: 'hsv', color: [ 195, 25, 99 ], valpha: 1 }
