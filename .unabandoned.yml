@@ -24,7 +24,8 @@ why-forked: >-
   dependencies of its own. The upstream repository still receives commits, so
   if it resumes releasing, moving back is an option. The fork ships the two
   fixes merged upstream after 5.0.3 and replaces xo, tsd and mocha with
-  node:test and a TypeScript check.
+  node:test and a TypeScript check. It also loads with require(), so CommonJS
+  packages can use it.
 
 used-by:
   - consumer: "@unabandoned/bootstrap-colorpicker"

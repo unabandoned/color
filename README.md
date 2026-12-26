@@ -21,6 +21,8 @@ npm install @unabandoned/color
 ## Usage
 ```js
 import Color from '@unabandoned/color';
+// or, in CommonJS
+const Color = require('@unabandoned/color');
 ```
 
 ### Constructors

@@ -3,8 +3,21 @@
 	"version": "5.1.1",
 	"description": "Color conversion and manipulation with CSS string support",
 	"type": "module",
-	"exports": "./index.js",
-	"types": "./index.d.ts",
+	"main": "./index.cjs",
+	"exports": {
+		".": {
+			"import": {
+				"types": "./index.d.ts",
+				"default": "./index.js"
+			},
+			"require": {
+				"types": "./index.d.cts",
+				"default": "./index.cjs"
+			}
+		},
+		"./package.json": "./package.json"
+	},
+	"types": "./index.d.cts",
 	"sideEffects": false,
 	"keywords": [
 		"color",
@@ -24,18 +37,20 @@
 	"files": [
 		"LICENSE",
 		"index.js",
-		"index.d.ts"
+		"index.cjs",
+		"index.d.ts",
+		"index.d.cts"
 	],
 	"scripts": {
-		"test": "node --test test/*.js && tsc --project test/tsconfig.json",
+		"test": "node --test test/*.js test/*.cjs && tsc --project test/tsconfig.json",
 		"prepare": "git config core.hooksPath .githooks || true"
 	},
 	"engines": {
 		"node": ">=18"
 	},
 	"dependencies": {
-		"@unabandoned/color-convert": "^3.2.0",
-		"@unabandoned/color-string": "^2.2.0"
+		"@unabandoned/color-convert": "^3.3.0",
+		"@unabandoned/color-string": "^2.3.0"
 	},
 	"devDependencies": {
 		"@commitlint/cli": "21.3.0",
