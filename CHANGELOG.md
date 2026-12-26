@@ -1,5 +1,17 @@
 # Changelog
 
+## [5.2.0](https://github.com/unabandoned/color/compare/color-v5.1.1...color-v5.2.0) (2026-12-26)
+
+
+### Features
+
+* load with require() ([#8](https://github.com/unabandoned/color/issues/8)) ([b849fb9](https://github.com/unabandoned/color/commit/b849fb93d967b139c572c9afc7bc3e81528e20c1))
+
+
+### Dependencies & maintenance
+
+* correct the HSL results in the README ([#6](https://github.com/unabandoned/color/issues/6)) ([dd6af40](https://github.com/unabandoned/color/commit/dd6af4051913365305841d89f045b22368e96097))
+
 ## [5.1.1](https://github.com/unabandoned/color/compare/color-v5.1.0...color-v5.1.1) (2026-12-25)
 
 
